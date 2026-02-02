@@ -1,0 +1,269 @@
+﻿/* ================================
+   V MASTER – REAL ESTATE SERVICES
+   Style.css – Enterprise Grade
+   Liền mạch = 1 | Rời rạc = 0
+================================ */
+
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #0d47a1;
+  --secondary: #1565c0;
+  --accent: #f9a825;
+  --bg: #f5f7fa;
+  --text: #1a1a1a;
+  --muted: #6b7280;
+  --white: #ffffff;
+  --success: #2e7d32;
+  --danger: #c62828;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ===== LAYOUT ===== */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: var(--white);
+  padding: 20px 16px;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+  background: var(--white);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  overflow-x: auto;
+}
+
+nav li {
+  flex: 1;
+}
+
+nav a {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--primary);
+  background: #e3f2fd;
+}
+
+/* ===== SECTION ===== */
+section {
+  margin-top: 20px;
+}
+
+.section-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  border-left: 4px solid var(--primary);
+  padding-left: 10px;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ===== SERVICE GRID ===== */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.service-item {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+
+.service-item img {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 10px;
+}
+
+.service-item h4 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.service-item span {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--secondary);
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: #000;
+}
+
+.btn-accent:hover {
+  opacity: 0.9;
+}
+
+/* ===== FORM ===== */
+form {
+  display: grid;
+  gap: 12px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.9rem;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* ===== STATUS ===== */
+.status-success {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.status-danger {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  margin-top: 40px;
+  padding: 20px 16px;
+  background: #0f172a;
+  color: #e5e7eb;
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+footer span {
+  color: var(--accent);
+}
+
+/* ===== OFFLINE PAGE ===== */
+.offline {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.offline h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.offline p {
+  color: var(--muted);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.25rem;
+  }
+
+  .section-title {
+    font-size: 1.05rem;
+  }
+}
